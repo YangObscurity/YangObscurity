@@ -1,23 +1,14 @@
 <p align="center">
-  <img src="./assets/banner.svg" width="100%" alt="YangObscurity - Embedded Systems, IoT Firmware, Backend Telemetry. A circuit board showing hardware, an ESP32 and a backend display linked by animated traces." />
+<a href="https://yangobscurity.github.io/"><picture><source media="(max-width: 1011px)" srcset="./assets/hero-m.svg"><img src="./assets/hero.svg" width="100%" align="top" alt="YangObscurity. I design the board, write the firmware and build the backend. First-year BSc (Hons) IT student, IoT specialism, Asia Pacific University, Kuala Lumpur."></picture></a>
+<a href="https://yangobscurity.github.io/#hardware-bench"><picture><source media="(max-width: 1011px)" srcset="./assets/hardware-m.svg"><img src="./assets/hardware.svg" width="100%" align="top" alt="Hardware. ESP32 translator: a handheld Chinese-English translator I took from schematic to acrylic case, 2022 to 2023. My own 2-layer board, battery power and GPRS, so it needs no Wi-Fi or phone. LCEDA, IP5306, LVGL."></picture></a>
+<a href="https://github.com/YangObscurity/GetDHTData"><picture><source media="(max-width: 1011px)" srcset="./assets/firmware-m.svg"><img src="./assets/firmware.svg" width="100%" align="top" alt="Firmware. GetDHTData: dual-core FreeRTOS telemetry that keeps sampling when Wi-Fi drops, then sends everything it held, in order. 127 frames of RAM hold about 3 minutes offline. GetSHT31Data takes the same design to I2C, SNTP time and NVS. C, ESP-IDF, FreeRTOS, FastAPI, PostgreSQL."></picture></a>
+<a href="https://github.com/YangObscurity/Interactive-Lecture-Engine"><picture><source media="(max-width: 1011px)" srcset="./assets/lecture-m.svg"><img src="./assets/lecture.svg" width="100%" align="top" alt="Software. Interactive-Lecture-Engine turns Markdown notes into an interactive course, with live charts and a map of what to learn first."></picture></a>
+<a href="https://github.com/YangObscurity/Git-Graveyard"><picture><source media="(max-width: 1011px)" srcset="./assets/graveyard-m.svg"><img src="./assets/graveyard.svg" width="100%" align="top" alt="Git-Graveyard: agents that bring abandoned repositories back to passing tests, with an independent audit."></picture></a>
+<a href="https://github.com/YangObscurity/en-zh-paper-convert"><picture><source media="(max-width: 1011px)" srcset="./assets/paper-m.svg"><img src="./assets/paper.svg" width="100%" align="top" alt="en-zh-paper-convert typesets an English paper in Chinese and keeps its columns, figures and tables in place."></picture></a>
+<a href="https://github.com/YangObscurity/openwebui-native-image-deadlock"><picture><source media="(max-width: 1011px)" srcset="./assets/images-m.svg"><img src="./assets/images.svg" width="100%" align="top" alt="Open WebUI, missing images: traced why images never reach remote models, and published the root cause and a workaround."></picture></a>
+<a href="https://github.com/YangObscurity?tab=repositories"><picture><source media="(max-width: 1011px)" srcset="./assets/stack-m.svg"><img src="./assets/stack.svg" width="100%" align="top" alt="Stack. Hardware: LCEDA, 2-layer PCB, IP5306 power, I2C, SPI, UART. Firmware: C, ESP-IDF, FreeRTOS, MicroPython, LVGL. Backend: Python, FastAPI, SQL, PostgreSQL, SQLAlchemy. Web: TypeScript, Vue 3, Next.js 16. Tooling: Linux, Docker, Git."></picture></a>
+<a href="https://github.com/YangObscurity"><picture><source media="(max-width: 1011px)" srcset="https://raw.githubusercontent.com/YangObscurity/YangObscurity/output/activity-m.svg"><img src="https://raw.githubusercontent.com/YangObscurity/YangObscurity/output/activity.svg" width="100%" align="top" alt="Activity. A snake eats my GitHub contributions of the last year."></picture></a>
+<a href="https://yangobscurity.github.io/"><picture><source media="(max-width: 1011px)" srcset="./assets/contact-site-m.svg"><img src="./assets/contact-site.svg" width="100%" align="top" alt="Portfolio: yangobscurity.github.io"></picture></a>
+<a href="mailto:yang.obscurity@gmail.com"><picture><source media="(max-width: 1011px)" srcset="./assets/contact-mail-m.svg"><img src="./assets/contact-mail.svg" width="100%" align="top" alt="Email: yang.obscurity@gmail.com"></picture></a>
+<a href="https://www.linkedin.com/in/yangobscurity/"><picture><source media="(max-width: 1011px)" srcset="./assets/contact-in-m.svg"><img src="./assets/contact-in.svg" width="100%" align="top" alt="LinkedIn: in/yangobscurity"></picture></a>
 </p>
-
-<p align="center">
-  <a href="mailto:yang.obscurity@gmail.com"><img src="./assets/datasheet.svg" width="100%" alt="First-year BSc (Hons) IT student (IoT specialism) at APU, Kuala Lumpur, working across the full telemetry chain: carrier PCBs in JLC EDA, ESP32 firmware in ESP-IDF and FreeRTOS, and FastAPI + PostgreSQL ingest services. Location: Kuala Lumpur, Malaysia. Email: yang.obscurity@gmail.com. Technical stack. LANG: C, Python, MicroPython, SQL; FIRMWARE: ESP32, ESP-IDF, FreeRTOS, LVGL, cJSON; BACKEND: FastAPI, PostgreSQL, SQLAlchemy, Pydantic; HW / OPS: JLC EDA, Linux, Docker, CMake, Git." /></a>
-</p>
-
-## Activity
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/YangObscurity/YangObscurity/output/github-contribution-grid-snake-pcb.svg" width="100%" alt="Contribution graph with a snake animation, drawn in the circuit-board palette" />
-</p>
-
-<details>
-<summary><img src="./assets/stats-label.svg" height="36" alt="GitHub stats" /></summary>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/YangObscurity/YangObscurity/output/cards/stats.svg" width="49%" alt="GitHub stats: stars, commits, pull requests, issues and contributions" />
-  <img src="https://raw.githubusercontent.com/YangObscurity/YangObscurity/output/cards/top-langs.svg" width="49%" alt="Most used languages" />
-</p>
-
-</details>
